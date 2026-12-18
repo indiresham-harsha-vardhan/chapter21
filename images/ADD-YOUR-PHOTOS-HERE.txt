@@ -1,0 +1,29 @@
+CHAPTER21 STATIC WEBSITE
+
+HOW TO RUN
+1. Extract the ZIP.
+2. Open index.html in Chrome, Edge, or Firefox.
+3. No React, Node.js, backend, database, payment gateway, or build step is required.
+
+HOW TO ADD YOUR OWN PHOTOS
+Put your photos in the images folder and use these exact filenames:
+hero.jpg
+runway-party.jpg
+runway-winter.jpg
+runway-casual.jpg
+runway-festive.jpg
+party-wear.jpg
+winter-wear.jpg
+casual-wear.jpg
+festive-wear.jpg
+offer-campaign.jpg
+new-arrival-01.jpg
+new-arrival-02.jpg
+new-arrival-03.jpg
+brand-story.jpg
+
+Use JPG, JPEG, PNG or WEBP, but if you use a different extension, update the matching image path in index.html or css/style.css.
+The images folder contains this guide; add your own image files there.
+The hero background is controlled in css/style.css at .hero-image.
+The left-to-right clothing runway is duplicated intentionally for a seamless continuous loop. Hovering pauses it.
+Current offer text can be edited in index.html.
